@@ -2,17 +2,11 @@
 
 \subsection{Seleção dos estudos}\label{sec:avaliacao}
 
-As decisões documentadas para esta revisão compreendem nove estudos
-aprovados (Tabela~\ref{tab:aprovados}), três estudos excluídos
-(Tabela~\ref{tab:reprovados}) e duas publicações com texto integral não
-recuperado (Tabela~\ref{tab:nao-recuperados}). O uso complementar do resumo
-de Gomes et al.~\citeano{gomes2025}, descrito na
-Seção~\ref{sec:fontes-complementares}, mantém a condição de texto integral
-não recuperado desse estudo e não altera o total de estudos aprovados.
-
-A Figura~\ref{fig:prisma} apresenta o percurso das 14 publicações documentadas.
-A ausência das contagens de identificação e triagem impede calcular a proporção
-de inclusão em relação ao total das buscas.
+As Tabelas~\ref{tab:aprovados} a~\ref{tab:nao-recuperados} apresentam as
+decisões individuais que compõem a Figura~\ref{fig:prisma}. Somente os nove
+estudos da Tabela~\ref{tab:aprovados} contribuem para a síntese. A base de
+14 publicações corresponde ao conjunto documentado, de modo que a razão
+entre nove e 14 não estima a taxa de inclusão das buscas.
 
 {\footnotesize
 \begin{longtable}{@{}>{\raggedright\arraybackslash}p{4.2cm}
@@ -30,9 +24,9 @@ de inclusão em relação ao total das buscas.
 \bottomrule
 \endfoot
 \cite{giamattei2024}\newline \emph{Monitoring tools for DevOps and microservices}
-  & Analisa ferramentas de monitoramento em ambientes DevOps e microsserviços,
-    contribuindo para a compreensão das práticas de observabilidade, métricas,
-    logs e traces. \\
+  & Classifica funções de monitoramento, entre elas a coleta de métricas,
+    a agregação de registros e o rastreamento. A classificação permite
+    comparar os sinais disponíveis nas ferramentas. \\
 \addlinespace
 \cite{plant2025}\newline \emph{Improving DevOps team performance through
   context-capability coalignment}
@@ -124,10 +118,9 @@ de inclusão em relação ao total das buscas.
 \midrule
 \cite{gomes2025}\newline \emph{A systematic mapping study on observability of
   microservices-based applications}
-  & Texto integral não recuperado. O resumo editorial é utilizado apenas
-    como referência conceitual complementar
-    (Seção~\ref{sec:fontes-complementares}); o estudo não integra o conjunto
-    dos nove estudos aprovados. \\
+  & Texto integral não recuperado. O resumo identifica um mapeamento
+    sobre microsserviços. A publicação não integra a síntese
+    (Seção~\ref{sec:fontes-complementares}). \\
 \addlinespace
 \cite{kumar2025}\newline \emph{A systematic literature review for
   investigating DevOps metrics to implement in software development
@@ -140,26 +133,32 @@ de inclusão em relação ao total das buscas.
 
 \FloatBarrier
 
-A aplicação do CE2 exige distinguir o alcance de uma proposta do grau de
-detalhe de sua implementação. A contribuição de Alongi et al.~\citeano{alongi2022}
-inclui princípios de desenho arquitetural que podem orientar a instrumentação
-em outros sistemas. Hrusto et al.~\citeano{hrusto2021} tratam de um mecanismo
-de filtragem de alertas e Borges et al.~\citeano{borges2024} comparam decisões
-de instrumentação em experimentos. Ambas as abordagens têm relação com o
-diagnóstico operacional. Sua exclusão restringe a análise de mecanismos
-específicos de resposta a falhas. Essa comparação retrospectiva esclarece o
-alcance da seleção, sem demonstrar que os avaliadores aplicaram um mesmo
-limiar de abrangência em todos os casos. A justificativa incompleta do CE3
-também impede descartar a perda de uma contribuição conceitual distinta.
+Para examinar o CE2 retrospectivamente, cabe perguntar se a contribuição
+se aplica a outras arquiteturas e se sua utilidade depende de reproduzir
+a solução avaliada. Alongi et al.~\citeano{alongi2022} descrevem princípios
+arquiteturais e um caso de uso. Hrusto et al.~\citeano{hrusto2021} estudam
+a filtragem de alertas e Borges et al.~\citeano{borges2024} comparam decisões
+de instrumentação por meio de experimentos. A distinção é insuficiente
+para assegurar um tratamento uniforme. Uma decisão experimental também
+pode orientar outras arquiteturas. As exclusões reduzem a representação
+de técnicas específicas de diagnóstico no terceiro objetivo.
+
+Para o CE3, a questão é se outro texto cobre a contribuição ao mesmo
+objetivo. O resumo de Gall e Pigni~\citeano{gall2022} anuncia um modelo
+conceitual de DevOps. No primeiro eixo, Azad e Hyrynsalmi~\citeano{azad2023}
+classificam fatores de sucesso, Amaro et al.~\citeano{amaro2025} relacionam
+capacidades e processos e Amaro et al.~\citeano{amaro2026} examinam uma
+transformação organizacional. A proximidade temática não demonstra
+redundância com nenhuma dessas obras. O primeiro objetivo pode, portanto,
+estar sub-representado quanto à definição de DevOps. Esta comparação
+avalia a justificativa disponível, sem alterar a seleção histórica.
 
 \subsection{Evidências por estudo}\label{sec:matriz-evidencias}
 
-A Tabela~\ref{tab:evidencias} identifica as passagens que sustentam a
-síntese. Os números na primeira coluna remetem aos objetivos específicos
-(OE) na ordem da Seção~\ref{sec:objetivos-especificos}. O quinto objetivo
-abrange o conjunto da matriz. Uma indicação de fonte localiza o apoio
-documental a uma afirmação e não certifica leitura integral por todos os
-autores.
+Os números de objetivos específicos (OE) seguem a ordem da
+Seção~\ref{sec:objetivos-especificos}. O OE 5 abrange toda a matriz.
+Na segunda coluna da Tabela~\ref{tab:evidencias}, a numeração de tabelas,
+seções, figuras e códigos pertence à publicação da primeira coluna.
 
 {\footnotesize
 \begin{longtable}{@{}>{\raggedright\arraybackslash}p{3.6cm}
@@ -178,58 +177,57 @@ autores.
 \bottomrule
 \endfoot
 \cite{azad2023}\newline OE 1 e 2 &
-O resumo agrupa fatores de sucesso em dimensões técnicas, organizacionais e
-socioculturais. &
-Fundamento geral. A classificação orienta a análise das equipes, sem medir
-o efeito de ferramentas em órgãos públicos. \\
+Entre os fatores extraídos de 38 estudos, a Tabela 2 inclui comunicação
+e colaboração entre áreas e identifica o desalinhamento entre departamentos. &
+Revisão de fatores de adoção. A classificação não mede a eficácia de um
+instrumento de diagnóstico. \\
 \addlinespace
 \cite{amaro2025}\newline OE 1 &
-A revisão relaciona capacidades DevOps aos processos do ciclo de vida do
-software (resumo e método). &
-Fundamento geral. Localiza a medição no ciclo de trabalho, sem estimar
-seu efeito no tempo de diagnóstico. \\
+A capacidade C08 agrupa monitoramento proativo, observabilidade e
+escalonamento automático na dimensão de medição. &
+A associação com processos do ciclo de vida se refere ao grupo de práticas.
+O efeito de cada uma permanece indeterminado. \\
 \addlinespace
 \cite{amaro2026}\newline OE 1 e 2 &
-O caso associa a transformação a uma esteira padronizada, a um catálogo de
-serviços e a uma plataforma comum (resumo). &
-Caso organizacional. A adoção conjunta impede atribuir os resultados a uma
-única capacidade. \\
+As Seções 4.2 e 4.3 descrevem dificuldades de adaptação à automação
+padronizada e o uso de um catálogo para identificar responsáveis. &
+Estudo empresarial. A mudança simultânea de processos e infraestrutura
+limita a atribuição de resultados. \\
 \addlinespace
 \cite{giamattei2024}\newline OE 1 e 3 &
-A Seção 7.2 e a Tabela 15 classificam padrões de monitoramento, incluindo
-métricas, agregação de logs e rastreamento. &
-Revisão de literatura cinzenta. Descreve funcionalidades disponíveis, sem
-comparar seu impacto em serviços públicos. \\
+A Tabela 15 distingue ferramentas com suporte a rastreamento distribuído
+(P2), métricas de aplicação (P3) e agregação de registros (P6). &
+Literatura cinzenta. A presença de uma função na ferramenta não informa a
+frequência de uso pela equipe. \\
 \addlinespace
 \cite{kosinska2023}\newline OE 1 e 3 &
-O resumo caracteriza o mapeamento de abordagens de observabilidade em
-aplicações nativas em nuvem. &
-Fundamento técnico. A transferência a ambientes legados depende das
-condições de instrumentação. \\
+A síntese da questão RQ1 inclui análise de dependências e de latência
+entre as motivações para observar aplicações em nuvem. &
+O mapeamento inclui propostas de solução e estudos de avaliação
+(Figura 9). Motivação e resultado medido são distintos. \\
 \addlinespace
 \cite{alongi2022}\newline OE 1 e 3 &
-O relato associa o registro de eventos a princípios de desenho para
-observabilidade (resumo). &
-Experiência arquitetural. A utilidade depende da arquitetura e dos eventos
-que o sistema registra. \\
+A Tabela 1 distingue a agregação de registros do rastreamento por
+identificador de requisição. &
+Relato de experiência. A recuperação do percurso depende da instrumentação
+de cada componente. \\
 \addlinespace
 \cite{figueredo2026}\newline OE 2 e 4 &
-A Tabela 5 reúne barreiras institucionais, tecnológicas, humanas e de
-segurança nos serviços digitais. &
-Evidência secundária sobre o setor público. As menções descrevem a
-digitalização em geral. \\
+A Tabela 5 registra barreiras de dados e segurança em 29 de 85 estudos e
+legais em 23 de 85. &
+A revisão aborda serviços públicos digitais em geral. As categorias
+admitem menções simultâneas. \\
 \addlinespace
 \cite{plant2025}\newline OE 2, 3 e 4 &
-O plano de transição registra o adiamento do compartilhamento de logs
-e do monitoramento automatizado (Tabela 4.5). &
-Caso público. A melhora percebida pela equipe não permite medir o efeito
-das ações adiadas. \\
+As ações 2.1.1.1 e 2.1.1.2 da Tabela 4.5 registram o adiamento dos
+acordos sobre registros e do monitoramento automatizado. &
+O plano indica o que se pretendia executar. A melhora percebida no caso
+público não mede o efeito das ações adiadas. \\
 \addlinespace
 \cite{linjama2026}\newline OE 2 e 3 &
-Os fatores F3 e F6 descrevem a cultura DevOps prévia e a ausência de
-legados. A discussão recomenda incorporar alertas à rotina da equipe. &
-Caso público de implantação contínua. A recomendação sobre alertas tem
-alcance distinto dos resultados observados no projeto. \\
+Na Tabela 2, F3 e F6 descrevem o contexto de adoção. B7 relaciona o
+diagnóstico mais simples à uniformidade de versões. &
+Estudo público de implantação contínua. A uniformidade das versões é uma explicação alternativa para o benefício percebido. \\
 \end{longtable}
 }
 
@@ -237,82 +235,109 @@ alcance distinto dos resultados observados no projeto. \\
 
 \subsubsection{Fundamentos da colaboração e da observabilidade}\label{sec:oe1}
 
-A integração entre desenvolvimento e operações depende tanto do acesso a
-informações quanto da divisão de responsabilidades
-\cite{azad2023,amaro2025,amaro2026}. A literatura técnica descreve como
-produzir e organizar esses dados \cite{kosinska2023,giamattei2024,alongi2022}.
-Ao aproximar os dois conjuntos de estudos, identificam-se duas decisões
-distintas. A primeira é escolher o que o sistema registra. A segunda é
-estabelecer quem interpreta o registro e como a equipe devolve a análise
-ao processo de desenvolvimento. A oportunidade de colaboração surge quando
-a mesma evidência orienta essas duas decisões.
+Azad e Hyrynsalmi~\citeano{azad2023} descrevem a colaboração entre
+áreas como um fator de adoção. A classificação de Amaro et
+al.~\citeano{amaro2025} ajuda a localizar a medição no trabalho cotidiano
+dessas áreas. Como a mesma categoria reúne observar, monitorar e ajustar
+recursos, uma associação entre essa categoria e um processo de entrega não
+permite isolar qual prática produziu um resultado.
+
+Na dimensão técnica, a agregação de registros reúne eventos, enquanto o
+rastreamento permite associá-los a uma requisição \cite{alongi2022}.
+A análise de dependências motiva parte dessas implementações
+\cite{kosinska2023}. Já a oferta das funções varia entre ferramentas
+\cite{giamattei2024}. Na dimensão organizacional, o catálogo de serviços
+descrito por Amaro et al.~\citeano{amaro2026} informa quem responde por um
+componente. As duas informações respondem a perguntas diferentes sobre
+um incidente. O rastreamento ajuda a localizar uma etapa da requisição.
+O catálogo ajuda a localizar a equipe responsável por ela.
 
 \subsubsection{Desafios no setor público}\label{sec:oe2}
 
-A revisão de Figueredo Jr. e Silva~\citeano{figueredo2026} situa as
-dificuldades institucionais e técnicas em um conjunto amplo de serviços.
-O caso neerlandês mostra uma expressão concreta dessas dificuldades.
-A definição de responsabilidades pelo monitoramento e o compartilhamento de
-eventos dependiam de acordos entre equipes \cite{plant2025}. No caso
-finlandês, a experiência prévia com práticas contínuas e a ausência de legados
-foram apontadas como facilitadores da implantação contínua \cite{linjama2026}. O contraste indica que a maturidade
-organizacional e as dependências entre sistemas precisam ser consideradas
-antes de transferir uma prática entre órgãos.
+As barreiras organizacionais identificadas na revisão de Figueredo Jr. e
+Silva~\citeano{figueredo2026} têm relação temática com as dificuldades de
+coordenação descritas por Azad e Hyrynsalmi~\citeano{azad2023}. No caso
+neerlandês, o plano previa combinar responsabilidades com a equipe de
+plataforma, compartilhar registros e automatizar o monitoramento.
+Plant et al.~\citeano{plant2025} atribuem o adiamento das melhorias a
+dificuldades técnicas e à prioridade dada a outras capacidades.
+O acordo era uma ação planejada. O estudo não estabelece que sua ausência
+tenha causado o adiamento.
+
+No projeto finlandês, a organização cliente já adotava práticas DevOps e
+o sistema foi iniciado sem legados. Os entrevistados consideraram que
+preservar a compatibilidade com processos existentes exigiria esforço
+adicional \cite{linjama2026}. No caso empresarial de Amaro et
+al.~\citeano{amaro2026}, equipes habituadas a outros processos relataram
+dificuldades de adaptação à nova automação. Esses contextos sugerem uma
+questão para a implantação em órgãos que mantêm serviços antigos. Antes de
+estimar o esforço de instrumentação, importa identificar quais componentes
+aceitam mudanças e quais precisam permanecer compatíveis com sistemas de
+outros departamentos. A comparação não estima o custo dessa adaptação.
 
 \subsubsection{Diagnóstico de incidentes e retorno às equipes}\label{sec:oe3}
 
-Em uma investigação de lentidão, por exemplo, uma métrica de latência pode
-indicar o intervalo afetado. Um rastreamento pode localizar o trecho da
-requisição que concentrou a espera. Os registros de eventos podem então
-ajudar a examinar o que ocorreu naquele serviço. Essa sequência ilustra
-uma possibilidade técnica derivada dos padrões de telemetria
-\cite{giamattei2024,kosinska2023}. Sua utilidade depende da correlação entre
-registros e de uma equipe que possa agir sobre o diagnóstico.
+Na classificação de Giamattei et al.~\citeano{giamattei2024}, 33 das 71
+ferramentas oferecem métricas de aplicação e 17 oferecem rastreamento
+distribuído. Essas contagens dizem respeito a funções que podem coexistir.
+Uma equipe que dispõe de métricas de latência pode identificar um intervalo
+de lentidão e ainda desconhecer em qual serviço a requisição esperou.
 
-O contraste entre os casos públicos delimita essa inferência. Linjama e
-Granlund~\citeano{linjama2026} recomendam integrar o acompanhamento dos
-alertas ao trabalho dos desenvolvedores. Plant et al.~\citeano{plant2025}
-registram o adiamento de ações necessárias a esse acompanhamento. Nenhum
-desses resultados permite quantificar a redução do tempo de diagnóstico
-atribuível à correlação dos três sinais em um órgão brasileiro.
+Considere, como exemplo analítico, uma solicitação digital que passa por
+um portal e por um serviço de cadastro. O rastreamento pode localizar a
+espera no segundo componente. Um registro associado à mesma requisição pode
+então indicar uma falha de consulta. Essa sequência combina os padrões de
+Alongi et al.~\citeano{alongi2022} com as motivações de diagnóstico
+mapeadas por Kosińska et al.~\citeano{kosinska2023}. A hipótese é que
+essa informação ajude as equipes a reproduzir o incidente e a orientar
+uma correção. O exemplo não corresponde a um incidente medido nos casos.
+
+O caso finlandês oferece uma explicação alternativa concreta. Os
+participantes deixaram de investigar diferenças de versão entre ambientes
+porque a aplicação era a mesma em todos eles \cite{linjama2026}.
+No caso neerlandês, houve melhora percebida pela equipe, embora parte do
+monitoramento permanecesse no plano \cite{plant2025}. Assim, a primeira
+pergunta ao interpretar um diagnóstico mais rápido é qual incerteza a
+mudança eliminou. Padronizar a versão elimina uma dúvida de configuração.
+Correlacionar eventos pode eliminar uma dúvida sobre o percurso da
+requisição. Os relatos não comparam essas intervenções.
 
 \subsubsection{Governança, segurança e proteção de dados}\label{sec:oe4}
 
-As barreiras de segurança identificadas por Figueredo Jr. e
-Silva~\citeano{figueredo2026} e o adiamento do compartilhamento de registros
-no caso de Plant et al.~\citeano{plant2025} ajudam a delimitar o problema de
-governança. Para interpretar um alerta em conjunto, as equipes precisam
-acordar quais registros podem consultar e com que finalidade. Os estudos
-descrevem o contexto organizacional. No Brasil, a análise dessas decisões
-também exige considerar a legislação aplicável.
+O quarto objetivo combina contexto organizacional e análise normativa.
+As barreiras de dados e segurança mapeadas por Figueredo Jr. e
+Silva~\citeano{figueredo2026} e a previsão de acordos sobre registros em
+Plant et al.~\citeano{plant2025} motivam a discussão. As obrigações
+aplicáveis no Brasil decorrem da legislação examinada na
+Seção~\ref{sec:setor-publico}.
 
-O acompanhamento do desempenho de um serviço público e a investigação
-técnica de uma requisição atendem a finalidades distintas
-\cite{brasil2021,brasil2024}. Um painel pode apresentar tempos agregados
-de atendimento. Já um registro detalhado pode permitir identificar uma
-pessoa. Nesse segundo caso, a finalidade da análise e a necessidade dos
-campos coletados orientam decisões sobre acesso e retenção
-\cite{brasil2018}. Em termos de engenharia, uma equipe pode correlacionar
-eventos por identificadores de requisição e restringir o acesso aos dados
-que permitem associá-los a pessoas. A possibilidade de reidentificação
-precisa ser avaliada em cada sistema. Trata-se de uma implicação para o
-projeto da telemetria, sem avaliação empírica da eficácia desse controle
-nos casos examinados.
+Um painel de desempenho pode apresentar tempos agregados de atendimento
+\cite{brasil2021}. Para investigar uma requisição específica, a equipe
+pode precisar de dados mais detalhados. Quando esses dados permitem
+identificar uma pessoa, a análise da finalidade e da necessidade de cada
+campo orienta o desenho da coleta \cite{brasil2018}. O tratamento
+preventivo de riscos também integra as diretrizes para as infraestruturas
+públicas digitais abrangidas pelo Decreto n.º 12.069/2024 \cite{brasil2024}.
 
-\subsubsection{Força das evidências e lacunas}\label{sec:oe5}
+Uma opção de engenharia seria separar o identificador técnico da
+requisição dos dados cadastrais e restringir o acesso à associação entre
+eles. Essa separação ainda pode permitir reidentificação. A proposta
+requer avaliação no sistema em questão. Os casos internacionais não
+testaram esse controle nem a conformidade com a legislação brasileira.
 
-Os estudos técnicos descrevem meios de tornar o comportamento de um
-sistema acessível à investigação. Os casos públicos ajudam a explicar em
-que condições a equipe consegue usar essa informação. A contribuição da
-comparação é localizar uma possível interrupção entre a coleta do sinal e
-a decisão operacional. Mesmo quando a instrumentação é tecnicamente viável,
-a falta de acordos sobre acesso, responsabilidade e resposta pode limitar
-seu uso. Essa interpretação é uma síntese teórica.
+\subsubsection{Força das evidências e limites da comparação}\label{sec:oe5}
 
-A colaboração prévia, a automação das entregas e a configuração do ambiente
-são explicações alternativas para os ganhos percebidos nos casos.
-A composição da amostra, as exclusões discutidas na
-Seção~\ref{sec:avaliacao} e as limitações da Seção~\ref{sec:limitacoes-metodo}
-restringem o alcance do resultado. Entre os nove estudos, permanece sem
-resposta a magnitude do efeito da observabilidade sobre incidentes em
-serviços públicos brasileiros.
+A síntese permite distinguir três relações. A primeira, entre um sinal e
+a operação que ele descreve, tem fundamento nos estudos de arquitetura
+e de ferramentas. A segunda, entre práticas de entrega e dificuldades
+de diagnóstico, aparece nos relatos de equipes públicas. A terceira,
+entre combinar sinais com a identificação do responsável e reduzir o tempo
+até o encaminhamento à equipe correta, é uma
+hipótese derivada da aproximação das duas primeiras.
+
+Nenhum dos dois casos públicos comparou incidentes semelhantes com e
+sem correlação de sinais, controlando as versões implantadas e as mudanças
+na organização das equipes. Tampouco houve observação direta de um serviço
+público brasileiro nesses casos. O alcance da comparação se restringe às
+publicações documentadas. A seleção descrita na Seção~\ref{sec:limitacoes-metodo}
+impede extrapolar essa ausência para a produção científica de um país.

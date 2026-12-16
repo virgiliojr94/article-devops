@@ -1,23 +1,26 @@
 \section{Considerações finais}\label{sec:consideracoes}
 
-Nos estudos analisados, a principal contribuição potencial da observabilidade
-para a cultura DevOps na Administração Pública consiste em oferecer às equipes
-de desenvolvimento e operação uma base comum para investigar falhas e decidir
-como responder a elas. Para que essa informação oriente uma decisão, as equipes
-precisam conseguir correlacionar os sinais, definir quem analisa os alertas e
-estabelecer quais dados podem ser coletados e compartilhados.
+A observabilidade oferece às equipes DevOps uma possibilidade técnica de
+relacionar um sintoma no serviço ao percurso de uma requisição e aos
+eventos que ocorreram durante sua execução. A contribuição dessa revisão
+é distinguir esse mecanismo de outras formas de simplificar o diagnóstico.
+O caso finlandês ilustra a eliminação de diferenças de versão entre
+ambientes. O caso neerlandês mostra como prioridades concorrentes e
+dificuldades técnicas podem adiar a instrumentação prevista.
 
-A comparação entre os estudos técnicos e os casos públicos indica onde essa
-relação pode se interromper. A capacidade de registrar eventos pouco esclarece
-sobre a resposta a incidentes quando faltam acordos de acesso ou quando a equipe
-adia o monitoramento. A maturidade prévia e a ausência de sistemas legados também
-podem explicar parte dos ganhos percebidos em iniciativas DevOps. Por isso, a
-evidência disponível não permite estimar quanto a observabilidade, isoladamente,
-reduziria o tempo de diagnóstico em órgãos brasileiros.
+A hipótese resultante é que associar os sinais de uma mesma requisição à
+identificação da equipe responsável pelo componente afetado pode reduzir
+o tempo entre a detecção do problema e o encaminhamento para investigação.
+A definição dos dados necessários e das permissões de acesso constitui
+uma decisão de projeto que, no contexto brasileiro, também exige análise
+normativa. O conjunto de estudos não permite estimar a dimensão desse
+possível benefício.
 
-A documentação incompleta da seleção e a ausência de avaliação formal do risco
-de viés restringem a generalização. Estudos futuros em serviços públicos
-brasileiros poderiam comparar incidentes de gravidade semelhante antes e depois
-da instrumentação, registrando mudanças simultâneas na automação, nas equipes
-e nas regras de acesso. Essa comparação ajudaria a distinguir a disponibilidade
-de sinais do uso efetivo desses sinais nas decisões operacionais.
+Uma pesquisa em serviços públicos poderia testar a hipótese registrando
+separadamente o horário do alerta, o primeiro encaminhamento à equipe
+correta e a confirmação da causa. O intervalo até o encaminhamento seria o desfecho principal. O tempo entre o encaminhamento e a confirmação da causa seria analisado à parte.
+A comparação de incidentes de gravidade
+e complexidade semelhantes deveria considerar mudanças de versão,
+automação das entregas, experiência da equipe e cobertura da instrumentação.
+Essa distinção permitiria verificar se um eventual ganho ocorre na
+localização da equipe, na identificação da causa ou em ambas as etapas.

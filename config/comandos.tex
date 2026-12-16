@@ -6,6 +6,8 @@
 %    \cite{alongi2022,borges2024}            -> [Alongi et al. 2022, Borges et al. 2024]
 %    Alongi et al. \citeano{alongi2022}      -> Alongi et al. [2022]  (citação narrativa)
 % =====================================================================
+% Mantém o espaço após a vírgula em citações múltiplas no estilo autor-ano.
+\renewcommand{\citepunct}{,\penalty100\relax\space}
 \makeatletter
 \newcommand{\citeano}[1]{%
   \nocite{#1}%

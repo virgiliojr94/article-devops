@@ -1,4 +1,5 @@
-# Observabilidade aplicada à cultura DevOps na Administração Pública
+# Observabilidade e cultura DevOps na Administração Pública
+
 
 Artigo científico **em construção**, escrito em LaTeX no modelo da SBC (Sociedade
 Brasileira de Computação), no Projeto Integrador da Pós-graduação em DevOps (IFMT).
@@ -44,14 +45,15 @@ A seção 2 contém os três eixos teóricos: 2.1 Cultura DevOps e seus fundamen
 na Administração Pública. A numeração é definida pelos comandos LaTeX; os nomes
 dos arquivos de apoio não a determinam.
 
-Os critérios e o processo de seleção ficam na seção 3; os resultados da seleção
-e suas tabelas ficam na seção 4. O resumo editorial de Gomes et al. (2025) é usado
-como referência conceitual complementar, fora dos nove estudos aprovados.
-Gomes e Kumar permanecem registrados como textos integrais não recuperados.
+A seção 3 explica a origem exploratória da seleção e a organização da
+leitura por temas. A figura começa nas 14 publicações documentadas.
+O histórico das buscas e a triagem anterior não puderam ser reconstruídos.
 
-O checklist PRISMA acompanha essas localizações e identifica os relatos ainda
-parciais. Os quantitativos por etapa e o fluxograma completo dependem da
-consolidação dos registros de busca.
+As tabelas da seção 4 registram nove inclusões, três exclusões e dois
+textos integrais não recuperados (Gomes e Kumar). O comparador da exclusão
+por sobreposição de Gall e Pigni permanece desconhecido. A Tabela 7 relaciona
+achados e objetivos e indica onde conferir cada achado na publicação de origem.
+O checklist PRISMA documenta o alcance do relato desta revisão narrativa.
 
 ## Citações (estilo da SBC)
 

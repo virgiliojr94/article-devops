@@ -10,13 +10,14 @@ como uma propriedade arquitetural que permite investigar o comportamento interno
 de um sistema a partir de sinais acessíveis durante sua execução.
 Enquanto o monitoramento acompanha indicadores e condições previamente definidos,
 a observabilidade favorece a investigação de comportamentos não antecipados a partir
-dos dados disponíveis. Giamattei et al.~\citeano{giamattei2024} destacam que as
-ferramentas operacionais possibilitam a coleta dessas informações, enquanto a observabilidade busca
-organizá-las e relacioná-las de maneira que auxiliem na compreensão dos problemas e na
-tomada de decisões pelas equipes de engenharia.
+dos dados disponíveis. Na revisão de Giamattei et al.~\citeano{giamattei2024}, a classificação
+das ferramentas identifica funções de monitoramento. Essas funções podem
+fornecer os sinais necessários para investigar uma falha. A disponibilidade
+de uma função, por si só, não informa se uma equipe consegue relacionar
+os sinais de vários serviços ou explicar um incidente.
 
-Essa visibilidade pode ser construída pela análise conjunta de três tipos de sinais
-de telemetria:
+A exposição adota três tipos de sinal descritos por Alongi et
+al.~\citeano{alongi2022} e Giamattei et al.~\citeano{giamattei2024}.
 
 \begin{samepage}
 \subsubsection{Métricas}\label{sec:metricas}
