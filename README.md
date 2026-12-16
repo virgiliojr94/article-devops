@@ -85,3 +85,11 @@ do artigo permanece em desenvolvimento.
 
 O protocolo de trabalho acadêmico do projeto encontra-se em
 docs/academic-workflow.md e é referenciado por AGENTS.md.
+
+## Atividade Avaliativa 3 — metodologia
+
+A entrada avulsa `atividade-03.tex` mantém a numeração da Seção 3 e usa
+a mesma fonte do artigo completo, `secoes/03-metodologia.tex`. Para compilar,
+selecione `atividade-03.tex` no Overleaf com pdfLaTeX ou execute
+`latexmk -pdf atividade-03.tex` na raiz do projeto. O fluxograma integra a
+metodologia. A lista de checagem PRISMA permanece no apêndice do artigo.
